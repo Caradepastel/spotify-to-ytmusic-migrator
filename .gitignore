@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+venv/
+env/
+.env
+browser.json
+oauth.json
+migration.db
+*.csv
+.DS_Store
